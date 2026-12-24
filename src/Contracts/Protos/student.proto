@@ -1,0 +1,22 @@
+syntax = "proto3";
+option csharp_namespace = "EduLookup.Contracts.Students";
+package students;
+
+service StudentGrpc {
+  rpc GetStudent (GetStudentRequest) returns (StudentReply);
+  rpc ListStudents (ListStudentsRequest) returns (StudentList);
+  rpc GetStudentsByIds (GetStudentsByIdsRequest) returns (StudentList);
+}
+
+message GetStudentRequest { int32 id = 1; }
+message ListStudentsRequest {}
+message GetStudentsByIdsRequest { repeated int32 ids = 1; }
+
+message StudentReply {
+  int32 id = 1;
+  string code = 2;
+  string full_name = 3;
+  string email = 4;
+  string class_name = 5;
+}
+message StudentList { repeated StudentReply students = 1; }
