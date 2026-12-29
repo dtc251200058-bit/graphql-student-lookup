@@ -6,6 +6,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Grpc.Net.ClientFactory" Version="2.80.0" />
+    <PackageReference Include="HotChocolate.AspNetCore" Version="15.1.16" />
     <ProjectReference Include="../Contracts/Contracts.csproj" />
   </ItemGroup>
 </Project>
